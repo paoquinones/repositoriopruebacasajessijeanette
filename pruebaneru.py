@@ -13,3 +13,5 @@ for palabra, frecuencia in frecuencias.items():
 
 for llave in frecuencias.keys():
     print(f"La palabra {llave} aparece {frecuencias[llave]} veces")
+
+# Comentario
